@@ -505,7 +505,7 @@ public class MultiSigScanner : IDisposable {
 		Plugin.Log.Debug($"[MultiSigScanner] Offset is 0x{moduleCopyOffset:X} ({moduleCopyPtr.ToInt64()} - {Module.BaseAddress.ToInt64()})");
 		Plugin.Log.Debug("[MultiSigScanner] Unmapping.");
 		PInvoke.UnmapViewOfFile((MEMORY_MAPPED_VIEW_ADDRESS)view.Value);
-        }
+        
         Plugin.Log.Debug("[MultiSigScanner] Unmapped.");
 	}
 }
